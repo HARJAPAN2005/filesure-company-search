@@ -1,5 +1,7 @@
 # FileSure — Company Search
 
+[Open the live directory](https://filesure-company-search-alpha.vercel.app/) · [Compare two active Manthan Logistics companies in Telangana](https://filesure-company-search-alpha.vercel.app/?q=Manthan+Logistics&state=Telangana&status=Active)
+
 Find an Indian company by its registered name, a former name or its company identification number (CIN). The [600 records](companies.csv) are fictional samples supplied for the FileSure assignment.
 
 ## Identifying the right company
