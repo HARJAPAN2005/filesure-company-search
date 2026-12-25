@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.npm-cache/
+.vite/
+screenshots/
+*.tsbuildinfo
+*.log
+.env*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+.vercel/
+scripts/evaluation.json
+ai-chats/*
+!ai-chats/.gitkeep
