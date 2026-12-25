@@ -12,6 +12,7 @@ screenshots/
 .idea/
 .vscode/
 .vercel/
+*recovery-codes*.txt
 scripts/evaluation.json
 ai-chats/*
 !ai-chats/.gitkeep
